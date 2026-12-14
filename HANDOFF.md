@@ -46,4 +46,4 @@ npm run dev
 ## Pointers
 - Status owner: unknown.
 - Other state files present: none.
-- Re-check with `python3 -I tools/hl-handoff-audit.py --check --repo .` from harness-library.
+- Re-check with `python3 -I <path to harness-library>/tools/hl-handoff-audit.py --check --repo <path to this checkout>`.
